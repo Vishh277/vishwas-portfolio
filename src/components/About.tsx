@@ -10,6 +10,7 @@ export default function About() {
         <SectionHeading
           eyebrow="About"
           title="Where manufacturing meets machine learning"
+          index="01"
         />
 
         <div className="grid gap-6 lg:grid-cols-3">

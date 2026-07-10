@@ -17,6 +17,7 @@ export default function Skills() {
           eyebrow="Skills"
           title="Tools & technologies I work with"
           subtitle="A blend of enterprise SAP expertise, applied AI, and engineering fundamentals."
+          index="03"
         />
 
         <div className="grid gap-6 md:grid-cols-3">

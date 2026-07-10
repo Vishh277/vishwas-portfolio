@@ -7,7 +7,7 @@ export default function Education() {
   return (
     <section id="education" className="section-pad px-6">
       <div className="mx-auto max-w-4xl">
-        <SectionHeading eyebrow="Education" title="Academic background" />
+        <SectionHeading eyebrow="Education" title="Academic background" index="05" />
 
         <div className="space-y-5">
           {education.map((e, i) => (

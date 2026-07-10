@@ -11,6 +11,7 @@ export default function Certifications() {
           eyebrow="Certifications"
           title="Continuous learning, certified"
           subtitle="Credentials spanning data science, computer vision and edge AI."
+          index="04"
         />
 
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
