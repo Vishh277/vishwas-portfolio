@@ -3,15 +3,15 @@
 @tailwind utilities;
 
 :root {
-  --bg: #060713;
-  --bg-soft: #0b0e1f;
+  --bg: #05100c;
+  --bg-soft: #0a1913;
   --card: rgba(255, 255, 255, 0.03);
-  --border: rgba(255, 255, 255, 0.08);
-  --text: #e8ecff;
-  --muted: #97a0c4;
-  --accent: #6d8bff;
-  --accent-2: #b06dff;
-  --accent-3: #4fd8e6;
+  --border: rgba(255, 255, 255, 0.09);
+  --text: #eafff5;
+  --muted: #93aca0;
+  --accent: #34d399;
+  --accent-2: #059f78;
+  --accent-3: #e3bd76;
 }
 
 * {
@@ -60,13 +60,13 @@ body {
 .aurora::before {
   top: -20%;
   left: -10%;
-  background: radial-gradient(circle at center, #4257ff 0%, transparent 70%);
+  background: radial-gradient(circle at center, #0f9d63 0%, transparent 70%);
 }
 
 .aurora::after {
   bottom: -25%;
   right: -10%;
-  background: radial-gradient(circle at center, #a24bff 0%, transparent 70%);
+  background: radial-gradient(circle at center, #b98a2e 0%, transparent 70%);
   animation-delay: -8s;
 }
 
@@ -113,13 +113,13 @@ body {
 
 .card-hover:hover {
   transform: translateY(-6px);
-  border-color: rgba(109, 139, 255, 0.45);
-  box-shadow: 0 20px 50px -20px rgba(109, 139, 255, 0.35);
+  border-color: rgba(52, 211, 153, 0.45);
+  box-shadow: 0 20px 50px -20px rgba(52, 211, 153, 0.35);
   background: rgba(255, 255, 255, 0.05);
 }
 
 .glow-ring {
-  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.06), 0 30px 80px -40px rgba(109, 139, 255, 0.6);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.06), 0 30px 80px -40px rgba(52, 211, 153, 0.55);
 }
 
 .section-pad {
@@ -140,7 +140,7 @@ body {
 }
 
 ::selection {
-  background: rgba(109, 139, 255, 0.35);
+  background: rgba(52, 211, 153, 0.35);
   color: #fff;
 }
 
